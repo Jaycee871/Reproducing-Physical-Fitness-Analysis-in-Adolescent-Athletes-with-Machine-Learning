@@ -1,0 +1,11 @@
+pair,paper_pca,paper_fi,paper_shap,paper_shap_pct,pd_pca,pd_fi,pd_shap,pd_shap_pct,nb_pca,nb_fi,nb_shap,nb_shap_pct
+track & field vs football,back muscle strength,standing long jump,standing long jump,15.9,grip strength (L),grip strength (L),weight(kg),18.2,grip strength (avg),standing long jump,standing long jump,15.2
+track & field vs baseball,eye hand coordination,BMI,BMI,24.1,grip strength (avg),BMI,BMI,22.2,grip strength (avg),BMI,BMI,19.1
+track & field vs swimming,body fat(%FAT),sit and reach,sit and reach,23.9,grip strength (L),push up,push up,16.4,back muscle strength,sit and reach,sit up,19.7
+track & field vs badminton,back muscle strength,standing long jump,standing long jump,16.6,grip strength (L),standing long jump,standing long jump,19.5,weight(kg),standing long jump,standing long jump,16.5
+football vs baseball,grip strength (avg),grip strength (L),BMI,21.6,grip strength (R),weight(kg),BMI,13.6,grip strength (avg),BMI,BMI,15.6
+football vs swimming,grip strength (avg),sit up,sit up,22.0,back muscle strength,sit up,sit up,18.4,grip strength (avg),grip strength (R),sit up,17.4
+football vs badminton,grip strength (avg),sit up,sit up,20.7,grip strength (R),sit up,sit up,19.2,grip strength (avg),sit up,sit up,20.4
+baseball vs swimming,body fat(%FAT),sit up,sit up,23.3,grip strength (R),sit up,sit up,25.5,grip strength (avg),BMI,sit up,27.1
+baseball vs badminton,grip strength (avg),weight(kg),sit up,26.6,grip strength (R),grip strength (L),grip strength (L),24.9,grip strength (avg),BMI,grip strength (L),23.5
+swimming vs badminton,grip strength (avg),grip strength (L),grip strength (L),20.5,grip strength (avg),side step,side step,23.7,weight(kg),grip strength (R),sit and reach,23.4
