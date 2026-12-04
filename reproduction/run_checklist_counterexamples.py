@@ -56,9 +56,9 @@ def make_scaler(protocol):
     return MinMaxScaler(feature_range=(-1, 1)) if protocol == "PDR" else StandardScaler()
 
 
-def run_pair(protocol, a, b, df, test_size=0.20, scaler_fit="train", smote="train", params="base"):
-    rng = SEED
-    sc = make_scaler(protocol)
+def run_pair(protocol, a, b, df, test_size=0.20, scaler_fit="train", smote="train", params="base", seed=SEED, scaling=True):
+    rng = seed
+    sc = make_scaler(protocol) if scaling else None
     if smote == "before_split":
         # wrong order: oversample first, then split (synthetic rows can reach the test set)
         d = df[df[TARGET].isin([a, b])] if protocol == "PNR" else df
@@ -81,20 +81,23 @@ def run_pair(protocol, a, b, df, test_size=0.20, scaler_fit="train", smote="trai
             Xtr, Xte, ytr, yte = train_test_split(d[F], d[TARGET], test_size=test_size, stratify=d[TARGET], random_state=rng)
             scale_src = d[F]
         ytr = (ytr == b).astype(int).values; yte = (yte == b).astype(int).values
-        if scaler_fit == "all":  # wrong: scaling parameters include the test rows
-            sc.fit(scale_src)
+        if sc is None:  # no scaling
+            Xtr, Xte = Xtr.values, Xte.values
         else:
-            sc.fit(Xtr)
-        Xtr, Xte = sc.transform(Xtr), sc.transform(Xte)
+            if scaler_fit == "all":  # wrong: scaling parameters include the test rows
+                sc.fit(scale_src)
+            else:
+                sc.fit(Xtr)
+            Xtr, Xte = sc.transform(Xtr), sc.transform(Xte)
         if smote == "train":
             Xfit, yfit = SMOTE(random_state=rng).fit_resample(Xtr, ytr)
         else:  # no oversampling
             Xfit, yfit = Xtr, ytr
 
     if params == "base":
-        model = XGBClassifier(**BASE_PARAMS).fit(Xfit, yfit)
+        model = XGBClassifier(**dict(BASE_PARAMS, random_state=rng)).fit(Xfit, yfit)
     elif params == "default":
-        model = XGBClassifier(**DEFAULT_PARAMS).fit(Xfit, yfit)
+        model = XGBClassifier(**dict(DEFAULT_PARAMS, random_state=rng)).fit(Xfit, yfit)
     else:  # re-tune: 5-fold CV random search on the training data
         space = {"n_estimators": list(range(50, 501, 10)), "max_depth": list(range(2, 11)),
                  "learning_rate": [0.01, 0.03, 0.05, 0.1, 0.2, 0.3], "subsample": [0.6, 0.8, 1.0],
@@ -119,7 +122,8 @@ def run_scenario(df, **kw):
         out[p] = dict(acc=np.mean([r["acc"] for r in rs]), auc=np.mean([r["auc"] for r in rs]),
                       shap_match=sum(r["shap_top"] == s for r, s in zip(rs, PAPER_SHAP)),
                       tf_fb=f'{rs[0]["shap_top"]} ({rs[0]["shap_pct"]:.1f}%)',
-                      pairs=[round(r["acc"], 2) for r in rs])
+                      pairs=[round(r["acc"], 2) for r in rs],
+                      shap_tops=[r["shap_top"] for r in rs], shap_pcts=[round(r["shap_pct"], 1) for r in rs])
     return out
 
 
@@ -148,6 +152,8 @@ SCENARIOS = [
     ("4", "Class imbalance", "SMOTE before splitting (leakage)", dict(df=FULL, smote="before_split")),
     ("5", "Model & hyperparameters", "XGBoost default hyperparameters", dict(df=FULL, params="default")),
     ("5", "Model & hyperparameters", "Re-tuned by 5-fold CV random search (20 draws)", dict(df=FULL, params="search")),
+    ("3", "Scaling", "No scaling", dict(df=FULL, scaling=False)),
+    ("6", "Randomness", "Random seed 1 instead of 42", dict(df=FULL, seed=1)),
 ]
 
 rows = []
@@ -158,7 +164,7 @@ for item, name, change, kw in SCENARIOS:
         rows.append(dict(item=item, checklist_item=name, change=change, protocol=p, rows=len(df),
                          mean_accuracy=round(r[p]["acc"], 2), mean_auroc=round(r[p]["auc"], 3),
                          shap_matches_paper=r[p]["shap_match"], tf_vs_fb_top_shap=r[p]["tf_fb"],
-                         pair_accuracies=r[p]["pairs"]))
+                         pair_accuracies=r[p]["pairs"], pair_shap_top=r[p]["shap_tops"], pair_shap_pct=r[p]["shap_pcts"]))
     print(item, change, {p: (round(r[p]["acc"], 2), r[p]["shap_match"], r[p]["tf_fb"]) for p in PROTOCOLS}, flush=True)
 
 res = pd.DataFrame(rows)
