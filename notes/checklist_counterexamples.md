@@ -29,6 +29,10 @@ Each experiment changes **one** checklist item on purpose (or does it the wrong 
 | 5 Model & hyperparameters | XGBoost default hyperparameters | PNR | 89.36 | +0.16 | 3.23 | 0.920 | 9/10 | standing long jump (17.0%) |
 | 5 Model & hyperparameters | Re-tuned by 5-fold CV random search (20 draws) | PDR | 87.86 | +0.64 | 6.06 | 0.915 | 9/10 | standing long jump (15.8%) |
 | 5 Model & hyperparameters | Re-tuned by 5-fold CV random search (20 draws) | PNR | 90.27 | +1.07 | 5.13 | 0.926 | 9/10 | standing long jump (17.5%) |
+| 3 Scaling | No scaling | PDR | 87.14 | -0.08 | 3.19 | 0.905 | 9/10 | standing long jump (17.2%) |
+| 3 Scaling | No scaling | PNR | 89.22 | +0.02 | 2.66 | 0.911 | 9/10 | standing long jump (18.3%) |
+| 6 Randomness | Random seed 1 instead of 42 | PDR | 88.32 | +1.10 | 7.92 | 0.913 | 8/10 | standing long jump (16.5%) |
+| 6 Randomness | Random seed 1 instead of 42 | PNR | 87.68 | -1.52 | 8.83 | 0.906 | 8/10 | standing long jump (17.6%) |
 | 8 Execution environment | Older packages: Python 3.8.20, scikit-learn 1.2.2, imbalanced-learn 0.10.1, XGBoost 1.7.6 | PDR | 87.31 | +0.09 | 2.50 | 0.905 | 9/10 | standing long jump (18.2%) |
 | 8 Execution environment | Older packages: Python 3.8.20, scikit-learn 1.2.2, imbalanced-learn 0.10.1, XGBoost 1.7.6 | PNR | 89.01 | -0.19 | 2.94 | 0.919 | 9/10 | standing long jump (18.0%) |
 
@@ -54,6 +58,10 @@ Each experiment changes **one** checklist item on purpose (or does it the wrong 
 | 5: XGBoost default hyperparameters | PNR | 84.57 | 90.41 | 87.25 | 92.47 | 87.28 | 93.80 | 89.17 | 91.95 | 88.46 | 88.24 |
 | 5: Re-tuned by 5-fold CV random search (20 draws) | PDR | 79.26 | 84.25 | 86.14 | 94.57 | 79.89 | 92.25 | 91.67 | 87.36 | 92.31 | 90.91 |
 | 5: Re-tuned by 5-fold CV random search (20 draws) | PNR | 85.64 | 91.78 | 89.22 | 94.62 | 84.97 | 93.02 | 89.17 | 90.80 | 92.31 | 91.18 |
+| 3: No scaling | PDR | 78.72 | 84.93 | 86.14 | 94.57 | 81.61 | 89.92 | 90.00 | 89.66 | 91.03 | 84.85 |
+| 3: No scaling | PNR | 86.17 | 90.41 | 86.27 | 93.55 | 85.55 | 90.70 | 86.67 | 91.95 | 89.74 | 91.18 |
+| 6: Random seed 1 instead of 42 | PDR | 82.45 | 91.10 | 92.08 | 91.30 | 86.78 | 93.02 | 85.83 | 90.80 | 91.03 | 78.79 |
+| 6: Random seed 1 instead of 42 | PNR | 87.23 | 87.67 | 92.16 | 90.32 | 81.50 | 89.15 | 88.33 | 89.66 | 88.46 | 82.35 |
 | 8: Older packages: Python 3.8.20, scikit-learn 1.2.2, imbalanced-learn 0.10.1, XGBoost 1.7.6 | PDR | 80.85 | 84.25 | 84.16 | 95.65 | 82.18 | 91.47 | 89.17 | 90.80 | 89.74 | 84.85 |
 | 8: Older packages: Python 3.8.20, scikit-learn 1.2.2, imbalanced-learn 0.10.1, XGBoost 1.7.6 | PNR | 82.45 | 89.73 | 87.25 | 93.55 | 85.55 | 93.80 | 89.17 | 91.95 | 88.46 | 88.24 |
 
