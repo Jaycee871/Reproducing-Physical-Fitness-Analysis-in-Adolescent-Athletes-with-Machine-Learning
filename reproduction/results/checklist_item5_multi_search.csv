@@ -1,0 +1,201 @@
+protocol,pair,paper_shap,base_shap,base_shap_pct,search_seed,params,shap,shap_pct
+PDR,track & field vs football,standing long jump,standing long jump,17.3,1,"{'subsample': 0.6, 'n_estimators': 430, 'max_depth': 6, 'learning_rate': 0.3, 'colsample_bytree': 1.0}",standing long jump,13.8
+PDR,track & field vs football,standing long jump,standing long jump,17.3,2,"{'subsample': 0.8, 'n_estimators': 90, 'max_depth': 5, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",standing long jump,14.8
+PDR,track & field vs football,standing long jump,standing long jump,17.3,3,"{'subsample': 0.6, 'n_estimators': 250, 'max_depth': 2, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",standing long jump,17.0
+PDR,track & field vs football,standing long jump,standing long jump,17.3,4,"{'subsample': 0.8, 'n_estimators': 490, 'max_depth': 6, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",standing long jump,17.1
+PDR,track & field vs football,standing long jump,standing long jump,17.3,5,"{'subsample': 0.6, 'n_estimators': 90, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",standing long jump,18.2
+PDR,track & field vs football,standing long jump,standing long jump,17.3,6,"{'subsample': 0.8, 'n_estimators': 120, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",standing long jump,18.5
+PDR,track & field vs football,standing long jump,standing long jump,17.3,7,"{'subsample': 1.0, 'n_estimators': 180, 'max_depth': 7, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",standing long jump,16.6
+PDR,track & field vs football,standing long jump,standing long jump,17.3,8,"{'subsample': 0.6, 'n_estimators': 430, 'max_depth': 8, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",standing long jump,16.1
+PDR,track & field vs football,standing long jump,standing long jump,17.3,9,"{'subsample': 0.8, 'n_estimators': 330, 'max_depth': 7, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",standing long jump,17.3
+PDR,track & field vs football,standing long jump,standing long jump,17.3,10,"{'subsample': 1.0, 'n_estimators': 500, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",standing long jump,16.5
+PDR,track & field vs baseball,BMI,BMI,17.7,1,"{'subsample': 0.8, 'n_estimators': 260, 'max_depth': 5, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",BMI,15.3
+PDR,track & field vs baseball,BMI,BMI,17.7,2,"{'subsample': 0.6, 'n_estimators': 260, 'max_depth': 8, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",BMI,16.4
+PDR,track & field vs baseball,BMI,BMI,17.7,3,"{'subsample': 0.8, 'n_estimators': 120, 'max_depth': 10, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",BMI,17.9
+PDR,track & field vs baseball,BMI,BMI,17.7,4,"{'subsample': 0.6, 'n_estimators': 120, 'max_depth': 4, 'learning_rate': 0.2, 'colsample_bytree': 1.0}",BMI,14.6
+PDR,track & field vs baseball,BMI,BMI,17.7,5,"{'subsample': 0.6, 'n_estimators': 370, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",BMI,14.3
+PDR,track & field vs baseball,BMI,BMI,17.7,6,"{'subsample': 0.6, 'n_estimators': 450, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",BMI,13.3
+PDR,track & field vs baseball,BMI,BMI,17.7,7,"{'subsample': 0.8, 'n_estimators': 330, 'max_depth': 7, 'learning_rate': 0.03, 'colsample_bytree': 1.0}",BMI,19.2
+PDR,track & field vs baseball,BMI,BMI,17.7,8,"{'subsample': 1.0, 'n_estimators': 80, 'max_depth': 9, 'learning_rate': 0.2, 'colsample_bytree': 0.8}",BMI,18.5
+PDR,track & field vs baseball,BMI,BMI,17.7,9,"{'subsample': 0.8, 'n_estimators': 330, 'max_depth': 7, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",BMI,15.2
+PDR,track & field vs baseball,BMI,BMI,17.7,10,"{'subsample': 0.8, 'n_estimators': 190, 'max_depth': 6, 'learning_rate': 0.03, 'colsample_bytree': 0.8}",BMI,20.2
+PDR,track & field vs swimming,sit and reach,sit and reach,17.3,1,"{'subsample': 0.8, 'n_estimators': 260, 'max_depth': 5, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",sit and reach,15.4
+PDR,track & field vs swimming,sit and reach,sit and reach,17.3,2,"{'subsample': 0.6, 'n_estimators': 260, 'max_depth': 8, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",sit and reach,15.9
+PDR,track & field vs swimming,sit and reach,sit and reach,17.3,3,"{'subsample': 1.0, 'n_estimators': 230, 'max_depth': 4, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit and reach,15.4
+PDR,track & field vs swimming,sit and reach,sit and reach,17.3,4,"{'subsample': 0.8, 'n_estimators': 490, 'max_depth': 6, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",sit and reach,15.3
+PDR,track & field vs swimming,sit and reach,sit and reach,17.3,5,"{'subsample': 1.0, 'n_estimators': 420, 'max_depth': 10, 'learning_rate': 0.03, 'colsample_bytree': 0.6}",sit and reach,16.2
+PDR,track & field vs swimming,sit and reach,sit and reach,17.3,6,"{'subsample': 0.8, 'n_estimators': 120, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit and reach,15.5
+PDR,track & field vs swimming,sit and reach,sit and reach,17.3,7,"{'subsample': 0.6, 'n_estimators': 270, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",sit and reach,15.5
+PDR,track & field vs swimming,sit and reach,sit and reach,17.3,8,"{'subsample': 1.0, 'n_estimators': 280, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit and reach,14.5
+PDR,track & field vs swimming,sit and reach,sit and reach,17.3,9,"{'subsample': 0.8, 'n_estimators': 330, 'max_depth': 7, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",sit and reach,15.5
+PDR,track & field vs swimming,sit and reach,sit and reach,17.3,10,"{'subsample': 0.8, 'n_estimators': 470, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",sargent jump,14.9
+PDR,track & field vs badminton,standing long jump,standing long jump,16.7,1,"{'subsample': 0.8, 'n_estimators': 260, 'max_depth': 5, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",standing long jump,16.7
+PDR,track & field vs badminton,standing long jump,standing long jump,16.7,2,"{'subsample': 0.8, 'n_estimators': 90, 'max_depth': 5, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",standing long jump,16.9
+PDR,track & field vs badminton,standing long jump,standing long jump,16.7,3,"{'subsample': 0.6, 'n_estimators': 300, 'max_depth': 10, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",standing long jump,17.0
+PDR,track & field vs badminton,standing long jump,standing long jump,16.7,4,"{'subsample': 0.6, 'n_estimators': 360, 'max_depth': 7, 'learning_rate': 0.3, 'colsample_bytree': 0.8}",standing long jump,15.4
+PDR,track & field vs badminton,standing long jump,standing long jump,16.7,5,"{'subsample': 0.6, 'n_estimators': 370, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",standing long jump,16.8
+PDR,track & field vs badminton,standing long jump,standing long jump,16.7,6,"{'subsample': 0.8, 'n_estimators': 250, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 1.0}",standing long jump,16.2
+PDR,track & field vs badminton,standing long jump,standing long jump,16.7,7,"{'subsample': 0.6, 'n_estimators': 270, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",standing long jump,16.6
+PDR,track & field vs badminton,standing long jump,standing long jump,16.7,8,"{'subsample': 1.0, 'n_estimators': 360, 'max_depth': 7, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",standing long jump,17.2
+PDR,track & field vs badminton,standing long jump,standing long jump,16.7,9,"{'subsample': 0.8, 'n_estimators': 480, 'max_depth': 7, 'learning_rate': 0.2, 'colsample_bytree': 0.8}",standing long jump,16.4
+PDR,track & field vs badminton,standing long jump,standing long jump,16.7,10,"{'subsample': 1.0, 'n_estimators': 500, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",standing long jump,15.9
+PDR,football vs baseball,BMI,BMI,18.3,1,"{'subsample': 0.8, 'n_estimators': 370, 'max_depth': 6, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",BMI,17.5
+PDR,football vs baseball,BMI,BMI,18.3,2,"{'subsample': 1.0, 'n_estimators': 250, 'max_depth': 4, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",BMI,15.8
+PDR,football vs baseball,BMI,BMI,18.3,3,"{'subsample': 0.8, 'n_estimators': 220, 'max_depth': 3, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",BMI,15.0
+PDR,football vs baseball,BMI,BMI,18.3,4,"{'subsample': 0.8, 'n_estimators': 220, 'max_depth': 3, 'learning_rate': 0.2, 'colsample_bytree': 1.0}",BMI,15.7
+PDR,football vs baseball,BMI,BMI,18.3,5,"{'subsample': 0.8, 'n_estimators': 140, 'max_depth': 4, 'learning_rate': 0.2, 'colsample_bytree': 1.0}",BMI,16.0
+PDR,football vs baseball,BMI,BMI,18.3,6,"{'subsample': 1.0, 'n_estimators': 380, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",BMI,17.1
+PDR,football vs baseball,BMI,BMI,18.3,7,"{'subsample': 0.8, 'n_estimators': 470, 'max_depth': 3, 'learning_rate': 0.3, 'colsample_bytree': 0.8}",BMI,14.8
+PDR,football vs baseball,BMI,BMI,18.3,8,"{'subsample': 1.0, 'n_estimators': 280, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",BMI,16.4
+PDR,football vs baseball,BMI,BMI,18.3,9,"{'subsample': 0.8, 'n_estimators': 480, 'max_depth': 7, 'learning_rate': 0.2, 'colsample_bytree': 0.8}",BMI,17.0
+PDR,football vs baseball,BMI,BMI,18.3,10,"{'subsample': 1.0, 'n_estimators': 470, 'max_depth': 6, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",BMI,16.0
+PDR,football vs swimming,sit up,sit up,16.8,1,"{'subsample': 0.8, 'n_estimators': 260, 'max_depth': 5, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",sit up,16.6
+PDR,football vs swimming,sit up,sit up,16.8,2,"{'subsample': 0.6, 'n_estimators': 260, 'max_depth': 8, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",sit up,16.9
+PDR,football vs swimming,sit up,sit up,16.8,3,"{'subsample': 1.0, 'n_estimators': 240, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",sit up,16.4
+PDR,football vs swimming,sit up,sit up,16.8,4,"{'subsample': 0.6, 'n_estimators': 170, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,16.6
+PDR,football vs swimming,sit up,sit up,16.8,5,"{'subsample': 1.0, 'n_estimators': 420, 'max_depth': 10, 'learning_rate': 0.03, 'colsample_bytree': 0.6}",sit up,17.7
+PDR,football vs swimming,sit up,sit up,16.8,6,"{'subsample': 0.8, 'n_estimators': 70, 'max_depth': 8, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,17.5
+PDR,football vs swimming,sit up,sit up,16.8,7,"{'subsample': 0.6, 'n_estimators': 270, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",sit up,16.4
+PDR,football vs swimming,sit up,sit up,16.8,8,"{'subsample': 0.6, 'n_estimators': 430, 'max_depth': 8, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",sit up,16.1
+PDR,football vs swimming,sit up,sit up,16.8,9,"{'subsample': 1.0, 'n_estimators': 480, 'max_depth': 5, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",sit up,16.7
+PDR,football vs swimming,sit up,sit up,16.8,10,"{'subsample': 0.6, 'n_estimators': 470, 'max_depth': 6, 'learning_rate': 0.03, 'colsample_bytree': 0.8}",sit up,17.2
+PDR,football vs badminton,sit up,sit up,23.8,1,"{'subsample': 0.6, 'n_estimators': 340, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",sit up,22.7
+PDR,football vs badminton,sit up,sit up,23.8,2,"{'subsample': 0.6, 'n_estimators': 260, 'max_depth': 8, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",sit up,23.6
+PDR,football vs badminton,sit up,sit up,23.8,3,"{'subsample': 1.0, 'n_estimators': 360, 'max_depth': 5, 'learning_rate': 0.2, 'colsample_bytree': 0.8}",sit up,22.3
+PDR,football vs badminton,sit up,sit up,23.8,4,"{'subsample': 0.8, 'n_estimators': 490, 'max_depth': 6, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",sit up,22.2
+PDR,football vs badminton,sit up,sit up,23.8,5,"{'subsample': 1.0, 'n_estimators': 420, 'max_depth': 10, 'learning_rate': 0.03, 'colsample_bytree': 0.6}",sit up,23.3
+PDR,football vs badminton,sit up,sit up,23.8,6,"{'subsample': 0.8, 'n_estimators': 120, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit up,23.4
+PDR,football vs badminton,sit up,sit up,23.8,7,"{'subsample': 0.8, 'n_estimators': 200, 'max_depth': 10, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",sit up,22.8
+PDR,football vs badminton,sit up,sit up,23.8,8,"{'subsample': 0.6, 'n_estimators': 340, 'max_depth': 6, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit up,21.2
+PDR,football vs badminton,sit up,sit up,23.8,9,"{'subsample': 1.0, 'n_estimators': 310, 'max_depth': 8, 'learning_rate': 0.3, 'colsample_bytree': 0.8}",sit up,23.3
+PDR,football vs badminton,sit up,sit up,23.8,10,"{'subsample': 0.6, 'n_estimators': 440, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,20.2
+PDR,baseball vs swimming,sit up,sit up,24.7,1,"{'subsample': 0.6, 'n_estimators': 430, 'max_depth': 6, 'learning_rate': 0.3, 'colsample_bytree': 1.0}",sit up,22.4
+PDR,baseball vs swimming,sit up,sit up,24.7,2,"{'subsample': 0.8, 'n_estimators': 250, 'max_depth': 3, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",sit up,23.6
+PDR,baseball vs swimming,sit up,sit up,24.7,3,"{'subsample': 0.8, 'n_estimators': 220, 'max_depth': 3, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,23.0
+PDR,baseball vs swimming,sit up,sit up,24.7,4,"{'subsample': 0.6, 'n_estimators': 170, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,23.5
+PDR,baseball vs swimming,sit up,sit up,24.7,5,"{'subsample': 0.6, 'n_estimators': 440, 'max_depth': 8, 'learning_rate': 0.01, 'colsample_bytree': 0.8}",sit up,30.1
+PDR,baseball vs swimming,sit up,sit up,24.7,6,"{'subsample': 0.6, 'n_estimators': 120, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",sit up,26.1
+PDR,baseball vs swimming,sit up,sit up,24.7,7,"{'subsample': 0.8, 'n_estimators': 330, 'max_depth': 7, 'learning_rate': 0.03, 'colsample_bytree': 1.0}",sit up,27.9
+PDR,baseball vs swimming,sit up,sit up,24.7,8,"{'subsample': 0.8, 'n_estimators': 260, 'max_depth': 6, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",sit up,24.5
+PDR,baseball vs swimming,sit up,sit up,24.7,9,"{'subsample': 1.0, 'n_estimators': 470, 'max_depth': 8, 'learning_rate': 0.2, 'colsample_bytree': 1.0}",sit up,24.4
+PDR,baseball vs swimming,sit up,sit up,24.7,10,"{'subsample': 0.8, 'n_estimators': 270, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",sit up,25.6
+PDR,baseball vs badminton,sit up,sit up,23.2,1,"{'subsample': 0.6, 'n_estimators': 490, 'max_depth': 3, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",sit up,23.9
+PDR,baseball vs badminton,sit up,sit up,23.2,2,"{'subsample': 0.8, 'n_estimators': 90, 'max_depth': 5, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,22.5
+PDR,baseball vs badminton,sit up,sit up,23.2,3,"{'subsample': 0.6, 'n_estimators': 250, 'max_depth': 9, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",sit up,22.1
+PDR,baseball vs badminton,sit up,sit up,23.2,4,"{'subsample': 0.6, 'n_estimators': 170, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,21.3
+PDR,baseball vs badminton,sit up,sit up,23.2,5,"{'subsample': 0.6, 'n_estimators': 370, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",sit up,22.0
+PDR,baseball vs badminton,sit up,sit up,23.2,6,"{'subsample': 0.8, 'n_estimators': 120, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit up,21.3
+PDR,baseball vs badminton,sit up,sit up,23.2,7,"{'subsample': 0.8, 'n_estimators': 330, 'max_depth': 7, 'learning_rate': 0.03, 'colsample_bytree': 1.0}",sit up,21.6
+PDR,baseball vs badminton,sit up,sit up,23.2,8,"{'subsample': 0.6, 'n_estimators': 70, 'max_depth': 7, 'learning_rate': 0.2, 'colsample_bytree': 0.8}",sit up,20.9
+PDR,baseball vs badminton,sit up,sit up,23.2,9,"{'subsample': 0.8, 'n_estimators': 480, 'max_depth': 7, 'learning_rate': 0.2, 'colsample_bytree': 0.8}",sit up,23.2
+PDR,baseball vs badminton,sit up,sit up,23.2,10,"{'subsample': 0.6, 'n_estimators': 440, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,21.4
+PDR,swimming vs badminton,grip strength (L),side step,24.2,1,"{'subsample': 0.6, 'n_estimators': 490, 'max_depth': 3, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",side step,22.7
+PDR,swimming vs badminton,grip strength (L),side step,24.2,2,"{'subsample': 0.8, 'n_estimators': 250, 'max_depth': 3, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",side step,21.5
+PDR,swimming vs badminton,grip strength (L),side step,24.2,3,"{'subsample': 0.6, 'n_estimators': 250, 'max_depth': 9, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",side step,21.8
+PDR,swimming vs badminton,grip strength (L),side step,24.2,4,"{'subsample': 0.6, 'n_estimators': 320, 'max_depth': 8, 'learning_rate': 0.03, 'colsample_bytree': 0.8}",side step,24.9
+PDR,swimming vs badminton,grip strength (L),side step,24.2,5,"{'subsample': 0.6, 'n_estimators': 290, 'max_depth': 7, 'learning_rate': 0.03, 'colsample_bytree': 0.6}",side step,23.7
+PDR,swimming vs badminton,grip strength (L),side step,24.2,6,"{'subsample': 1.0, 'n_estimators': 450, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",side step,24.4
+PDR,swimming vs badminton,grip strength (L),side step,24.2,7,"{'subsample': 0.6, 'n_estimators': 270, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",side step,23.8
+PDR,swimming vs badminton,grip strength (L),side step,24.2,8,"{'subsample': 0.8, 'n_estimators': 150, 'max_depth': 6, 'learning_rate': 0.03, 'colsample_bytree': 0.8}",side step,25.0
+PDR,swimming vs badminton,grip strength (L),side step,24.2,9,"{'subsample': 0.8, 'n_estimators': 180, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",side step,24.1
+PDR,swimming vs badminton,grip strength (L),side step,24.2,10,"{'subsample': 1.0, 'n_estimators': 500, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",side step,22.7
+PNR,track & field vs football,standing long jump,standing long jump,17.3,1,"{'subsample': 0.8, 'n_estimators': 260, 'max_depth': 5, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",standing long jump,17.7
+PNR,track & field vs football,standing long jump,standing long jump,17.3,2,"{'subsample': 0.8, 'n_estimators': 140, 'max_depth': 9, 'learning_rate': 0.2, 'colsample_bytree': 0.8}",standing long jump,17.1
+PNR,track & field vs football,standing long jump,standing long jump,17.3,3,"{'subsample': 0.6, 'n_estimators': 300, 'max_depth': 10, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",standing long jump,18.1
+PNR,track & field vs football,standing long jump,standing long jump,17.3,4,"{'subsample': 0.6, 'n_estimators': 210, 'max_depth': 8, 'learning_rate': 0.3, 'colsample_bytree': 1.0}",standing long jump,16.3
+PNR,track & field vs football,standing long jump,standing long jump,17.3,5,"{'subsample': 1.0, 'n_estimators': 320, 'max_depth': 3, 'learning_rate': 0.2, 'colsample_bytree': 1.0}",standing long jump,16.6
+PNR,track & field vs football,standing long jump,standing long jump,17.3,6,"{'subsample': 0.8, 'n_estimators': 120, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",standing long jump,18.2
+PNR,track & field vs football,standing long jump,standing long jump,17.3,7,"{'subsample': 0.6, 'n_estimators': 140, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",standing long jump,18.9
+PNR,track & field vs football,standing long jump,standing long jump,17.3,8,"{'subsample': 1.0, 'n_estimators': 280, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",standing long jump,16.6
+PNR,track & field vs football,standing long jump,standing long jump,17.3,9,"{'subsample': 0.8, 'n_estimators': 330, 'max_depth': 7, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",standing long jump,17.4
+PNR,track & field vs football,standing long jump,standing long jump,17.3,10,"{'subsample': 1.0, 'n_estimators': 430, 'max_depth': 5, 'learning_rate': 0.03, 'colsample_bytree': 0.8}",standing long jump,18.1
+PNR,track & field vs baseball,BMI,BMI,16.6,1,"{'subsample': 0.6, 'n_estimators': 340, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",BMI,15.8
+PNR,track & field vs baseball,BMI,BMI,16.6,2,"{'subsample': 0.6, 'n_estimators': 260, 'max_depth': 8, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",BMI,16.6
+PNR,track & field vs baseball,BMI,BMI,16.6,3,"{'subsample': 0.6, 'n_estimators': 250, 'max_depth': 2, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",BMI,14.5
+PNR,track & field vs baseball,BMI,BMI,16.6,4,"{'subsample': 0.8, 'n_estimators': 280, 'max_depth': 4, 'learning_rate': 0.03, 'colsample_bytree': 0.6}",BMI,17.4
+PNR,track & field vs baseball,BMI,BMI,16.6,5,"{'subsample': 0.8, 'n_estimators': 140, 'max_depth': 4, 'learning_rate': 0.2, 'colsample_bytree': 1.0}",BMI,15.9
+PNR,track & field vs baseball,BMI,BMI,16.6,6,"{'subsample': 1.0, 'n_estimators': 190, 'max_depth': 10, 'learning_rate': 0.03, 'colsample_bytree': 0.6}",BMI,19.5
+PNR,track & field vs baseball,BMI,BMI,16.6,7,"{'subsample': 0.8, 'n_estimators': 200, 'max_depth': 10, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",BMI,16.8
+PNR,track & field vs baseball,BMI,BMI,16.6,8,"{'subsample': 1.0, 'n_estimators': 130, 'max_depth': 5, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",BMI,20.1
+PNR,track & field vs baseball,BMI,BMI,16.6,9,"{'subsample': 0.8, 'n_estimators': 330, 'max_depth': 7, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",BMI,16.0
+PNR,track & field vs baseball,BMI,BMI,16.6,10,"{'subsample': 0.6, 'n_estimators': 470, 'max_depth': 6, 'learning_rate': 0.03, 'colsample_bytree': 0.8}",BMI,16.3
+PNR,track & field vs swimming,sit and reach,sit and reach,18.2,1,"{'subsample': 0.6, 'n_estimators': 490, 'max_depth': 3, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",sit and reach,14.6
+PNR,track & field vs swimming,sit and reach,sit and reach,18.2,2,"{'subsample': 0.8, 'n_estimators': 140, 'max_depth': 9, 'learning_rate': 0.2, 'colsample_bytree': 0.8}",sit and reach,16.1
+PNR,track & field vs swimming,sit and reach,sit and reach,18.2,3,"{'subsample': 1.0, 'n_estimators': 230, 'max_depth': 4, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit and reach,15.4
+PNR,track & field vs swimming,sit and reach,sit and reach,18.2,4,"{'subsample': 1.0, 'n_estimators': 240, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",sit and reach,16.7
+PNR,track & field vs swimming,sit and reach,sit and reach,18.2,5,"{'subsample': 1.0, 'n_estimators': 320, 'max_depth': 3, 'learning_rate': 0.2, 'colsample_bytree': 1.0}",sit and reach,15.2
+PNR,track & field vs swimming,sit and reach,sit and reach,18.2,6,"{'subsample': 0.8, 'n_estimators': 70, 'max_depth': 8, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit and reach,16.1
+PNR,track & field vs swimming,sit and reach,sit and reach,18.2,7,"{'subsample': 0.6, 'n_estimators': 270, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",sit and reach,16.8
+PNR,track & field vs swimming,sit and reach,sit and reach,18.2,8,"{'subsample': 0.8, 'n_estimators': 260, 'max_depth': 6, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",sit and reach,16.4
+PNR,track & field vs swimming,sit and reach,sit and reach,18.2,9,"{'subsample': 0.8, 'n_estimators': 180, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit and reach,16.2
+PNR,track & field vs swimming,sit and reach,sit and reach,18.2,10,"{'subsample': 1.0, 'n_estimators': 430, 'max_depth': 5, 'learning_rate': 0.03, 'colsample_bytree': 0.8}",sit and reach,18.5
+PNR,track & field vs badminton,standing long jump,standing long jump,17.7,1,"{'subsample': 1.0, 'n_estimators': 220, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",standing long jump,19.2
+PNR,track & field vs badminton,standing long jump,standing long jump,17.7,2,"{'subsample': 1.0, 'n_estimators': 270, 'max_depth': 6, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",standing long jump,19.4
+PNR,track & field vs badminton,standing long jump,standing long jump,17.7,3,"{'subsample': 0.8, 'n_estimators': 220, 'max_depth': 3, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",standing long jump,17.1
+PNR,track & field vs badminton,standing long jump,standing long jump,17.7,4,"{'subsample': 0.6, 'n_estimators': 170, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",standing long jump,18.5
+PNR,track & field vs badminton,standing long jump,standing long jump,17.7,5,"{'subsample': 0.6, 'n_estimators': 290, 'max_depth': 7, 'learning_rate': 0.03, 'colsample_bytree': 0.6}",standing long jump,18.0
+PNR,track & field vs badminton,standing long jump,standing long jump,17.7,6,"{'subsample': 0.8, 'n_estimators': 250, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 1.0}",standing long jump,18.6
+PNR,track & field vs badminton,standing long jump,standing long jump,17.7,7,"{'subsample': 0.6, 'n_estimators': 270, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",standing long jump,17.8
+PNR,track & field vs badminton,standing long jump,standing long jump,17.7,8,"{'subsample': 1.0, 'n_estimators': 480, 'max_depth': 7, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",standing long jump,18.1
+PNR,track & field vs badminton,standing long jump,standing long jump,17.7,9,"{'subsample': 1.0, 'n_estimators': 470, 'max_depth': 8, 'learning_rate': 0.2, 'colsample_bytree': 1.0}",standing long jump,18.8
+PNR,track & field vs badminton,standing long jump,standing long jump,17.7,10,"{'subsample': 0.6, 'n_estimators': 440, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",standing long jump,18.2
+PNR,football vs baseball,BMI,BMI,16.0,1,"{'subsample': 0.8, 'n_estimators': 370, 'max_depth': 6, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",BMI,15.7
+PNR,football vs baseball,BMI,BMI,16.0,2,"{'subsample': 0.8, 'n_estimators': 440, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",BMI,15.9
+PNR,football vs baseball,BMI,BMI,16.0,3,"{'subsample': 1.0, 'n_estimators': 360, 'max_depth': 5, 'learning_rate': 0.2, 'colsample_bytree': 0.8}",BMI,14.5
+PNR,football vs baseball,BMI,BMI,16.0,4,"{'subsample': 1.0, 'n_estimators': 240, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",BMI,16.8
+PNR,football vs baseball,BMI,BMI,16.0,5,"{'subsample': 0.8, 'n_estimators': 140, 'max_depth': 4, 'learning_rate': 0.2, 'colsample_bytree': 1.0}",BMI,16.5
+PNR,football vs baseball,BMI,BMI,16.0,6,"{'subsample': 0.6, 'n_estimators': 450, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",BMI,15.0
+PNR,football vs baseball,BMI,BMI,16.0,7,"{'subsample': 0.8, 'n_estimators': 200, 'max_depth': 10, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",BMI,14.8
+PNR,football vs baseball,BMI,BMI,16.0,8,"{'subsample': 1.0, 'n_estimators': 370, 'max_depth': 5, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",BMI,15.0
+PNR,football vs baseball,BMI,BMI,16.0,9,"{'subsample': 1.0, 'n_estimators': 440, 'max_depth': 8, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",BMI,15.1
+PNR,football vs baseball,BMI,BMI,16.0,10,"{'subsample': 0.6, 'n_estimators': 440, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",BMI,14.2
+PNR,football vs swimming,sit up,sit up,19.3,1,"{'subsample': 0.6, 'n_estimators': 340, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",sit up,18.0
+PNR,football vs swimming,sit up,sit up,19.3,2,"{'subsample': 1.0, 'n_estimators': 250, 'max_depth': 4, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,16.5
+PNR,football vs swimming,sit up,sit up,19.3,3,"{'subsample': 0.6, 'n_estimators': 470, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",sit up,16.5
+PNR,football vs swimming,sit up,sit up,19.3,4,"{'subsample': 0.8, 'n_estimators': 50, 'max_depth': 6, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit up,22.2
+PNR,football vs swimming,sit up,sit up,19.3,5,"{'subsample': 1.0, 'n_estimators': 220, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",sit up,19.9
+PNR,football vs swimming,sit up,sit up,19.3,6,"{'subsample': 0.8, 'n_estimators': 250, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 1.0}",sit up,17.8
+PNR,football vs swimming,sit up,sit up,19.3,7,"{'subsample': 0.8, 'n_estimators': 50, 'max_depth': 9, 'learning_rate': 0.2, 'colsample_bytree': 0.8}",sit up,20.3
+PNR,football vs swimming,sit up,sit up,19.3,8,"{'subsample': 0.8, 'n_estimators': 310, 'max_depth': 3, 'learning_rate': 0.2, 'colsample_bytree': 0.8}",sit up,16.2
+PNR,football vs swimming,sit up,sit up,19.3,9,"{'subsample': 1.0, 'n_estimators': 440, 'max_depth': 8, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit up,18.2
+PNR,football vs swimming,sit up,sit up,19.3,10,"{'subsample': 1.0, 'n_estimators': 470, 'max_depth': 6, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",sit up,16.8
+PNR,football vs badminton,sit up,sit up,25.3,1,"{'subsample': 0.6, 'n_estimators': 340, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",sit up,24.6
+PNR,football vs badminton,sit up,sit up,25.3,2,"{'subsample': 0.8, 'n_estimators': 290, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",sit up,23.4
+PNR,football vs badminton,sit up,sit up,25.3,3,"{'subsample': 0.6, 'n_estimators': 470, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",sit up,22.5
+PNR,football vs badminton,sit up,sit up,25.3,4,"{'subsample': 0.6, 'n_estimators': 320, 'max_depth': 8, 'learning_rate': 0.03, 'colsample_bytree': 0.8}",sit up,26.3
+PNR,football vs badminton,sit up,sit up,25.3,5,"{'subsample': 0.6, 'n_estimators': 180, 'max_depth': 6, 'learning_rate': 0.2, 'colsample_bytree': 1.0}",sit up,24.4
+PNR,football vs badminton,sit up,sit up,25.3,6,"{'subsample': 1.0, 'n_estimators': 380, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",sit up,24.2
+PNR,football vs badminton,sit up,sit up,25.3,7,"{'subsample': 0.6, 'n_estimators': 380, 'max_depth': 7, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",sit up,23.3
+PNR,football vs badminton,sit up,sit up,25.3,8,"{'subsample': 1.0, 'n_estimators': 480, 'max_depth': 7, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit up,23.6
+PNR,football vs badminton,sit up,sit up,25.3,9,"{'subsample': 1.0, 'n_estimators': 440, 'max_depth': 8, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit up,24.2
+PNR,football vs badminton,sit up,sit up,25.3,10,"{'subsample': 1.0, 'n_estimators': 500, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit up,23.5
+PNR,baseball vs swimming,sit up,sit up,22.7,1,"{'subsample': 0.6, 'n_estimators': 340, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",sit up,22.6
+PNR,baseball vs swimming,sit up,sit up,22.7,2,"{'subsample': 0.8, 'n_estimators': 140, 'max_depth': 9, 'learning_rate': 0.2, 'colsample_bytree': 0.8}",sit up,22.7
+PNR,baseball vs swimming,sit up,sit up,22.7,3,"{'subsample': 0.8, 'n_estimators': 220, 'max_depth': 3, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,19.6
+PNR,baseball vs swimming,sit up,sit up,22.7,4,"{'subsample': 0.8, 'n_estimators': 280, 'max_depth': 4, 'learning_rate': 0.03, 'colsample_bytree': 0.6}",sit up,23.7
+PNR,baseball vs swimming,sit up,sit up,22.7,5,"{'subsample': 0.6, 'n_estimators': 370, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",sit up,21.8
+PNR,baseball vs swimming,sit up,sit up,22.7,6,"{'subsample': 1.0, 'n_estimators': 440, 'max_depth': 6, 'learning_rate': 0.3, 'colsample_bytree': 1.0}",sit up,22.0
+PNR,baseball vs swimming,sit up,sit up,22.7,7,"{'subsample': 0.8, 'n_estimators': 200, 'max_depth': 10, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",sit up,21.7
+PNR,baseball vs swimming,sit up,sit up,22.7,8,"{'subsample': 0.6, 'n_estimators': 420, 'max_depth': 8, 'learning_rate': 0.03, 'colsample_bytree': 0.6}",sit up,22.8
+PNR,baseball vs swimming,sit up,sit up,22.7,9,"{'subsample': 1.0, 'n_estimators': 440, 'max_depth': 8, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit up,21.5
+PNR,baseball vs swimming,sit up,sit up,22.7,10,"{'subsample': 0.6, 'n_estimators': 390, 'max_depth': 5, 'learning_rate': 0.05, 'colsample_bytree': 1.0}",sit up,22.1
+PNR,baseball vs badminton,sit up,sit up,24.5,1,"{'subsample': 0.6, 'n_estimators': 340, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",sit up,21.8
+PNR,baseball vs badminton,sit up,sit up,24.5,2,"{'subsample': 0.8, 'n_estimators': 180, 'max_depth': 2, 'learning_rate': 0.3, 'colsample_bytree': 1.0}",sit up,23.3
+PNR,baseball vs badminton,sit up,sit up,24.5,3,"{'subsample': 1.0, 'n_estimators': 230, 'max_depth': 4, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,24.2
+PNR,baseball vs badminton,sit up,sit up,24.5,4,"{'subsample': 0.6, 'n_estimators': 170, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,23.1
+PNR,baseball vs badminton,sit up,sit up,24.5,5,"{'subsample': 0.6, 'n_estimators': 180, 'max_depth': 6, 'learning_rate': 0.2, 'colsample_bytree': 1.0}",sit up,22.6
+PNR,baseball vs badminton,sit up,sit up,24.5,6,"{'subsample': 0.8, 'n_estimators': 270, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,23.1
+PNR,baseball vs badminton,sit up,sit up,24.5,7,"{'subsample': 0.8, 'n_estimators': 200, 'max_depth': 10, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",sit up,23.1
+PNR,baseball vs badminton,sit up,sit up,24.5,8,"{'subsample': 0.6, 'n_estimators': 380, 'max_depth': 7, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",sit up,24.2
+PNR,baseball vs badminton,sit up,sit up,24.5,9,"{'subsample': 0.6, 'n_estimators': 410, 'max_depth': 2, 'learning_rate': 0.1, 'colsample_bytree': 0.6}",sit up,23.1
+PNR,baseball vs badminton,sit up,sit up,24.5,10,"{'subsample': 0.6, 'n_estimators': 440, 'max_depth': 9, 'learning_rate': 0.3, 'colsample_bytree': 0.6}",sit up,23.2
+PNR,swimming vs badminton,grip strength (L),side step,19.7,1,"{'subsample': 0.6, 'n_estimators': 210, 'max_depth': 3, 'learning_rate': 0.03, 'colsample_bytree': 1.0}",side step,21.2
+PNR,swimming vs badminton,grip strength (L),side step,19.7,2,"{'subsample': 0.8, 'n_estimators': 350, 'max_depth': 2, 'learning_rate': 0.05, 'colsample_bytree': 0.6}",side step,19.7
+PNR,swimming vs badminton,grip strength (L),side step,19.7,3,"{'subsample': 0.6, 'n_estimators': 300, 'max_depth': 10, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",side step,20.0
+PNR,swimming vs badminton,grip strength (L),side step,19.7,4,"{'subsample': 0.8, 'n_estimators': 60, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 1.0}",standing long jump,22.1
+PNR,swimming vs badminton,grip strength (L),side step,19.7,5,"{'subsample': 0.6, 'n_estimators': 50, 'max_depth': 6, 'learning_rate': 0.2, 'colsample_bytree': 0.6}",side step,20.8
+PNR,swimming vs badminton,grip strength (L),side step,19.7,6,"{'subsample': 1.0, 'n_estimators': 130, 'max_depth': 10, 'learning_rate': 0.03, 'colsample_bytree': 0.6}",standing long jump,22.4
+PNR,swimming vs badminton,grip strength (L),side step,19.7,7,"{'subsample': 0.6, 'n_estimators': 140, 'max_depth': 9, 'learning_rate': 0.1, 'colsample_bytree': 1.0}",side step,22.0
+PNR,swimming vs badminton,grip strength (L),side step,19.7,8,"{'subsample': 1.0, 'n_estimators': 130, 'max_depth': 8, 'learning_rate': 0.03, 'colsample_bytree': 0.6}",standing long jump,22.4
+PNR,swimming vs badminton,grip strength (L),side step,19.7,9,"{'subsample': 1.0, 'n_estimators': 410, 'max_depth': 2, 'learning_rate': 0.03, 'colsample_bytree': 1.0}",side step,20.1
+PNR,swimming vs badminton,grip strength (L),side step,19.7,10,"{'subsample': 0.6, 'n_estimators': 390, 'max_depth': 5, 'learning_rate': 0.05, 'colsample_bytree': 1.0}",side step,21.4
