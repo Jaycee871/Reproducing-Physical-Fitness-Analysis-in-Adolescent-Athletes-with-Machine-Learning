@@ -1,0 +1,21 @@
+protocol,pair,paper_shap,scaled_shap,scaled_shap_pct,scaled_accuracy,unscaled_shap,unscaled_shap_pct,unscaled_accuracy
+PDR,track & field vs football,standing long jump,sargent jump,22.4,72.87,standing long jump,35.8,68.62
+PDR,track & field vs baseball,BMI,BMI,14.3,84.25,standing long jump,24.4,77.4
+PDR,track & field vs swimming,sit and reach,sit and reach,16.5,88.12,standing long jump,22.9,75.25
+PDR,track & field vs badminton,standing long jump,standing long jump,16.1,92.39,standing long jump,33.4,84.78
+PDR,football vs baseball,BMI,BMI,20.4,74.71,weight(kg),15.2,71.26
+PDR,football vs swimming,sit up,sit up,21.0,87.6,sit up,21.0,88.37
+PDR,football vs badminton,sit up,sit up,21.8,82.5,sit up,30.9,75.0
+PDR,baseball vs swimming,sit up,sit up,21.8,90.8,sit up,21.4,83.91
+PDR,baseball vs badminton,sit up,sit up,18.6,85.9,sit up,21.6,84.62
+PDR,swimming vs badminton,grip strength (L),side step,21.9,90.91,standing long jump,29.6,72.73
+PNR,track & field vs football,standing long jump,standing long jump,18.3,78.19,standing long jump,39.8,70.21
+PNR,track & field vs baseball,BMI,sargent jump,15.7,93.15,standing long jump,24.1,87.67
+PNR,track & field vs swimming,sit and reach,sit and reach,16.4,80.39,standing long jump,18.1,70.59
+PNR,track & field vs badminton,standing long jump,standing long jump,15.6,92.47,standing long jump,34.3,79.57
+PNR,football vs baseball,BMI,BMI,24.3,80.92,weight(kg),16.0,75.72
+PNR,football vs swimming,sit up,sit up,21.1,88.37,sit up,22.6,85.27
+PNR,football vs badminton,sit up,sit up,25.1,80.0,sit up,29.9,69.17
+PNR,baseball vs swimming,sit up,sit up,23.8,94.25,sit up,23.3,91.95
+PNR,baseball vs badminton,sit up,sit up,19.6,88.46,sit up,21.9,84.62
+PNR,swimming vs badminton,grip strength (L),side step,20.2,91.18,standing long jump,32.7,61.76
