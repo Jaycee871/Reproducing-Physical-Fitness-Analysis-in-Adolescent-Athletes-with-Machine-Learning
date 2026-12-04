@@ -1,4 +1,4 @@
-"""Table 3 style analysis (1st PCA component, XGBoost feature importance, SHAP value)
+"""Table 3 style analysis (SHAP value)
 for the 10 sport pairs, using a 20% train / 80% test split.
 
 All other settings follow run_10pair_xgboost.py: two protocols, fixed public-notebook
@@ -12,7 +12,6 @@ from collections import Counter
 import numpy as np
 import pandas as pd
 import xgboost as xgb
-from sklearn.decomposition import PCA
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import MinMaxScaler, StandardScaler
 from imblearn.over_sampling import SMOTE
@@ -74,19 +73,16 @@ def analyse(protocol, a, b, seed):
     contrib = model.get_booster().predict(xgb.DMatrix(Xte2), pred_contribs=True)[:, :-1]
     shap = np.abs(contrib).mean(0)
     shap = shap / shap.sum() * 100
-    fi = model.feature_importances_
-    pc1 = np.abs(PCA(n_components=1).fit(Xtr2).components_[0])
-    return dict(pca=F[int(np.argmax(pc1))], fi=F[int(np.argmax(fi))],
-                shap=F[int(np.argmax(shap))], shap_pct=float(shap.max()), shap_all=shap)
+    return dict(shap=F[int(np.argmax(shap))], shap_pct=float(shap.max()), shap_all=shap)
 
 
 protocols = ["Paper-description", "Public-notebook"]
 rows = []
 for (a, b), paper in zip(PAIRS, PAPER):
-    row = dict(pair=f"{a} vs {b}", paper_pca=paper[0], paper_fi=paper[1], paper_shap=paper[2], paper_shap_pct=paper[3])
+    row = dict(pair=f"{a} vs {b}", paper_shap=paper[2], paper_shap_pct=paper[3])
     for p, key in zip(protocols, ["pd", "nb"]):
         r = analyse(p, a, b, RANDOM_STATE)
-        row.update({f"{key}_pca": r["pca"], f"{key}_fi": r["fi"], f"{key}_shap": r["shap"], f"{key}_shap_pct": round(r["shap_pct"], 1)})
+        row.update({f"{key}_shap": r["shap"], f"{key}_shap_pct": round(r["shap_pct"], 1)})
     rows.append(row)
 res = pd.DataFrame(rows)
 CSV_OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -108,20 +104,18 @@ def mark(v, ref):
 
 
 L = ["# Table 3 Reproduction — 20/80 Train/Test Split", "",
-     "This report rebuilds the paper's Table 3 (essential physical fitness elements per sport pair: 1st principal component, XGBoost feature importance and SHAP value) with the train/test ratio reversed to **20% training and 80% testing**. All other settings follow `run_10pair_xgboost.py`.", "",
+     "This report rebuilds the SHAP value column of the paper's Table 3 (the most important physical fitness element per sport pair) with the train/test ratio reversed to **20% training and 80% testing**. All other settings follow `run_10pair_xgboost.py`.", "",
      "## 1. Lee et al. (2024) Table 3 (80/20 split, for reference)", "",
-     "| Sports types | 1st Principal Component (PCA) | Feature Importance | SHAP Value |", "|---|---|---|---|"]
+     "| Sports types | SHAP Value |", "|---|---|"]
 for _, r in res.iterrows():
-    L.append(f"| {r['pair']} | {r['paper_pca']} | {r['paper_fi']} | {r['paper_shap']} ({r['paper_shap_pct']}%) |")
+    L.append(f"| {r['pair']} | {r['paper_shap']} ({r['paper_shap_pct']}%) |")
 for key, name in [("pd", "Paper-description reconstruction"), ("nb", "Public-notebook reconstruction")]:
     L += ["", f"## {2 if key == 'pd' else 3}. {name} (20/80)", "",
           "✓ = same as the paper, ✗ = different.", "",
-          "| Sports types | 1st Principal Component (PCA) | Feature Importance | SHAP Value |", "|---|---|---|---|"]
+          "| Sports types | SHAP Value |", "|---|---|"]
     for _, r in res.iterrows():
-        L.append(f"| {r['pair']} | {mark(r[key+'_pca'], r['paper_pca'])} | {mark(r[key+'_fi'], r['paper_fi'])} | "
-                 f"{mark(r[key+'_shap'], r['paper_shap'])} ({r[key+'_shap_pct']}%) |")
-    L.append("| **Matches with paper** | " + " | ".join(
-        f"**{int((res[key+'_'+c] == res['paper_'+c]).sum())}/10**" for c in ["pca", "fi", "shap"]) + " |")
+        L.append(f"| {r['pair']} | {mark(r[key+'_shap'], r['paper_shap'])} ({r[key+'_shap_pct']}%) |")
+    L.append(f"| **Matches with paper** | **{int((res[key+'_shap'] == res['paper_shap']).sum())}/10** |")
 L += ["", "## 4. Track & field vs football: stability across 30 seeds", "",
       f"Seeds {STABILITY_SEEDS.start}–{STABILITY_SEEDS.stop - 1}; split, SMOTE and XGBoost seeds change together.", "",
       "| Protocol | Times ranked first by SHAP | Top 3 by mean SHAP share |", "|---|---|---|"]
@@ -132,9 +126,7 @@ for p in protocols:
 L += ["", "## 5. Method notes", "",
       "- Data: public `sports datasets.csv` (1,434 rows); grip strength L/R/avg are kept as separate features.",
       "- SHAP: XGBoost built-in TreeSHAP (`pred_contribs`) on the test set; share = mean |SHAP| of a feature / sum over all features.",
-      "- Feature importance: XGBoost `feature_importances_`.",
-      "- PCA: feature with the largest absolute loading on the 1st principal component of the scaled training data.",
-      "- The paper does not describe exactly how its PCA and SHAP percentages were computed, so PCA results and percentages may differ for methodological reasons.",
+      "- The paper does not describe exactly how its SHAP percentages were computed, so percentages may differ for methodological reasons.",
       "- The paper used an 80/20 split; this 20/80 variant is a sensitivity check, not a like-for-like replication."]
 REPORT.write_text("\n".join(L) + "\n", encoding="utf-8")
 print("\n".join(L))
