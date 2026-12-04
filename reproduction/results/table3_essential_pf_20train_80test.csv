@@ -1,11 +1,11 @@
-pair,paper_shap,paper_shap_pct,pd_shap,pd_shap_pct,nb_shap,nb_shap_pct
-track & field vs football,standing long jump,15.9,weight(kg),18.2,standing long jump,15.2
-track & field vs baseball,BMI,24.1,BMI,22.2,BMI,19.1
-track & field vs swimming,sit and reach,23.9,push up,16.4,sit up,19.7
-track & field vs badminton,standing long jump,16.6,standing long jump,19.5,standing long jump,16.5
-football vs baseball,BMI,21.6,BMI,13.6,BMI,15.6
-football vs swimming,sit up,22.0,sit up,18.4,sit up,17.4
-football vs badminton,sit up,20.7,sit up,19.2,sit up,20.4
-baseball vs swimming,sit up,23.3,sit up,25.5,sit up,27.1
-baseball vs badminton,sit up,26.6,grip strength (L),24.9,grip strength (L),23.5
-swimming vs badminton,grip strength (L),20.5,side step,23.7,sit and reach,23.4
+pair,paper_shap,paper_shap_pct,pd_8020_shap,pd_8020_shap_pct,pd_shap,pd_shap_pct,nb_8020_shap,nb_8020_shap_pct,nb_shap,nb_shap_pct
+track & field vs football,standing long jump,15.9,standing long jump,17.3,weight(kg),18.2,standing long jump,17.3,standing long jump,15.2
+track & field vs baseball,BMI,24.1,BMI,17.7,BMI,22.2,BMI,16.6,BMI,19.1
+track & field vs swimming,sit and reach,23.9,sit and reach,17.3,push up,16.4,sit and reach,18.2,sit up,19.7
+track & field vs badminton,standing long jump,16.6,standing long jump,16.7,standing long jump,19.5,standing long jump,17.7,standing long jump,16.5
+football vs baseball,BMI,21.6,BMI,18.3,BMI,13.6,BMI,16.0,BMI,15.6
+football vs swimming,sit up,22.0,sit up,16.8,sit up,18.4,sit up,19.3,sit up,17.4
+football vs badminton,sit up,20.7,sit up,23.8,sit up,19.2,sit up,25.3,sit up,20.4
+baseball vs swimming,sit up,23.3,sit up,24.7,sit up,25.5,sit up,22.7,sit up,27.1
+baseball vs badminton,sit up,26.6,sit up,23.2,grip strength (L),24.9,sit up,24.5,grip strength (L),23.5
+swimming vs badminton,grip strength (L),20.5,side step,24.2,side step,23.7,side step,19.7,sit and reach,23.4

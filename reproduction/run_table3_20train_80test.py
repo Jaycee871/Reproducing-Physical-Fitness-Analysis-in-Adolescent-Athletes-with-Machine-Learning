@@ -53,18 +53,18 @@ F = [c for c in df.columns if c != TARGET]
 X, y = df[F], df[TARGET]
 
 
-def split(protocol, a, b, seed):
+def split(protocol, a, b, seed, test_size=TEST_SIZE):
     if protocol == "Paper-description":
-        Xtr, Xte, ytr, yte = train_test_split(X, y, test_size=TEST_SIZE, stratify=y, random_state=seed)
+        Xtr, Xte, ytr, yte = train_test_split(X, y, test_size=test_size, stratify=y, random_state=seed)
         mtr, mte = ytr.isin([a, b]), yte.isin([a, b])
         return Xtr[mtr], Xte[mte], ytr[mtr], MinMaxScaler(feature_range=(-1, 1))
     d = df[df[TARGET].isin([a, b])]
-    Xtr, Xte, ytr, yte = train_test_split(d[F], d[TARGET], test_size=TEST_SIZE, stratify=d[TARGET], random_state=seed)
+    Xtr, Xte, ytr, yte = train_test_split(d[F], d[TARGET], test_size=test_size, stratify=d[TARGET], random_state=seed)
     return Xtr, Xte, ytr, StandardScaler()
 
 
-def analyse(protocol, a, b, seed):
-    Xtr, Xte, ytr, sc = split(protocol, a, b, seed)
+def analyse(protocol, a, b, seed, test_size=TEST_SIZE):
+    Xtr, Xte, ytr, sc = split(protocol, a, b, seed, test_size)
     ytr = ytr.map({a: 0, b: 1}).astype(int)
     Xtr2, Xte2 = sc.fit_transform(Xtr), sc.transform(Xte)
     Xs, ys = SMOTE(random_state=seed).fit_resample(Xtr2, ytr)
@@ -82,7 +82,9 @@ for (a, b), paper in zip(PAIRS, PAPER):
     row = dict(pair=f"{a} vs {b}", paper_shap=paper[2], paper_shap_pct=paper[3])
     for p, key in zip(protocols, ["pd", "nb"]):
         r = analyse(p, a, b, RANDOM_STATE)
-        row.update({f"{key}_shap": r["shap"], f"{key}_shap_pct": round(r["shap_pct"], 1)})
+        r0 = analyse(p, a, b, RANDOM_STATE, test_size=0.20)
+        row.update({f"{key}_8020_shap": r0["shap"], f"{key}_8020_shap_pct": round(r0["shap_pct"], 1),
+                    f"{key}_shap": r["shap"], f"{key}_shap_pct": round(r["shap_pct"], 1)})
     rows.append(row)
 res = pd.DataFrame(rows)
 CSV_OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -103,19 +105,21 @@ def mark(v, ref):
     return f"{v} ✓" if v == ref else f"{v} ✗"
 
 
-L = ["# Table 3 Reproduction — 20/80 Train/Test Split", "",
-     "This report rebuilds the SHAP value column of the paper's Table 3 (the most important physical fitness element per sport pair) with the train/test ratio reversed to **20% training and 80% testing**. All other settings follow `run_10pair_xgboost.py`.", "",
+L = ["# Table 3 Reproduction — SHAP Value, 80/20 vs 20/80 Train/Test Split", "",
+     "This report rebuilds the SHAP value column of the paper's Table 3 (the most important physical fitness element per sport pair) and compares the original **80/20** train/test split with the reversed **20/80** split. All other settings follow `run_10pair_xgboost.py`.", "",
      "## 1. Lee et al. (2024) Table 3 (80/20 split, for reference)", "",
      "| Sports types | SHAP Value |", "|---|---|"]
 for _, r in res.iterrows():
     L.append(f"| {r['pair']} | {r['paper_shap']} ({r['paper_shap_pct']}%) |")
 for key, name in [("pd", "Paper-description reconstruction"), ("nb", "Public-notebook reconstruction")]:
-    L += ["", f"## {2 if key == 'pd' else 3}. {name} (20/80)", "",
+    L += ["", f"## {2 if key == 'pd' else 3}. {name}", "",
           "✓ = same as the paper, ✗ = different.", "",
-          "| Sports types | SHAP Value |", "|---|---|"]
+          "| Sports types | SHAP Value (80/20) | SHAP Value (20/80) |", "|---|---|---|"]
     for _, r in res.iterrows():
-        L.append(f"| {r['pair']} | {mark(r[key+'_shap'], r['paper_shap'])} ({r[key+'_shap_pct']}%) |")
-    L.append(f"| **Matches with paper** | **{int((res[key+'_shap'] == res['paper_shap']).sum())}/10** |")
+        L.append(f"| {r['pair']} | {mark(r[key+'_8020_shap'], r['paper_shap'])} ({r[key+'_8020_shap_pct']}%) | "
+                 f"{mark(r[key+'_shap'], r['paper_shap'])} ({r[key+'_shap_pct']}%) |")
+    L.append(f"| **Matches with paper** | **{int((res[key+'_8020_shap'] == res['paper_shap']).sum())}/10** | "
+             f"**{int((res[key+'_shap'] == res['paper_shap']).sum())}/10** |")
 L += ["", "## 4. Track & field vs football: stability across 30 seeds", "",
       f"Seeds {STABILITY_SEEDS.start}–{STABILITY_SEEDS.stop - 1}; split, SMOTE and XGBoost seeds change together.", "",
       "| Protocol | Times ranked first by SHAP | Top 3 by mean SHAP share |", "|---|---|---|"]

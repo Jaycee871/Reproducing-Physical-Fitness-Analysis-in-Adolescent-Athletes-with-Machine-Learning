@@ -1,6 +1,6 @@
-# Table 3 Reproduction — 20/80 Train/Test Split
+# Table 3 Reproduction — SHAP Value, 80/20 vs 20/80 Train/Test Split
 
-This report rebuilds the SHAP value column of the paper's Table 3 (the most important physical fitness element per sport pair) with the train/test ratio reversed to **20% training and 80% testing**. All other settings follow `run_10pair_xgboost.py`.
+This report rebuilds the SHAP value column of the paper's Table 3 (the most important physical fitness element per sport pair) and compares the original **80/20** train/test split with the reversed **20/80** split. All other settings follow `run_10pair_xgboost.py`.
 
 ## 1. Lee et al. (2024) Table 3 (80/20 split, for reference)
 
@@ -17,41 +17,41 @@ This report rebuilds the SHAP value column of the paper's Table 3 (the most impo
 | baseball vs badminton | sit up (26.6%) |
 | swimming vs badminton | grip strength (L) (20.5%) |
 
-## 2. Paper-description reconstruction (20/80)
+## 2. Paper-description reconstruction
 
 ✓ = same as the paper, ✗ = different.
 
-| Sports types | SHAP Value |
-|---|---|
-| track & field vs football | weight(kg) ✗ (18.2%) |
-| track & field vs baseball | BMI ✓ (22.2%) |
-| track & field vs swimming | push up ✗ (16.4%) |
-| track & field vs badminton | standing long jump ✓ (19.5%) |
-| football vs baseball | BMI ✓ (13.6%) |
-| football vs swimming | sit up ✓ (18.4%) |
-| football vs badminton | sit up ✓ (19.2%) |
-| baseball vs swimming | sit up ✓ (25.5%) |
-| baseball vs badminton | grip strength (L) ✗ (24.9%) |
-| swimming vs badminton | side step ✗ (23.7%) |
-| **Matches with paper** | **6/10** |
+| Sports types | SHAP Value (80/20) | SHAP Value (20/80) |
+|---|---|---|
+| track & field vs football | standing long jump ✓ (17.3%) | weight(kg) ✗ (18.2%) |
+| track & field vs baseball | BMI ✓ (17.7%) | BMI ✓ (22.2%) |
+| track & field vs swimming | sit and reach ✓ (17.3%) | push up ✗ (16.4%) |
+| track & field vs badminton | standing long jump ✓ (16.7%) | standing long jump ✓ (19.5%) |
+| football vs baseball | BMI ✓ (18.3%) | BMI ✓ (13.6%) |
+| football vs swimming | sit up ✓ (16.8%) | sit up ✓ (18.4%) |
+| football vs badminton | sit up ✓ (23.8%) | sit up ✓ (19.2%) |
+| baseball vs swimming | sit up ✓ (24.7%) | sit up ✓ (25.5%) |
+| baseball vs badminton | sit up ✓ (23.2%) | grip strength (L) ✗ (24.9%) |
+| swimming vs badminton | side step ✗ (24.2%) | side step ✗ (23.7%) |
+| **Matches with paper** | **9/10** | **6/10** |
 
-## 3. Public-notebook reconstruction (20/80)
+## 3. Public-notebook reconstruction
 
 ✓ = same as the paper, ✗ = different.
 
-| Sports types | SHAP Value |
-|---|---|
-| track & field vs football | standing long jump ✓ (15.2%) |
-| track & field vs baseball | BMI ✓ (19.1%) |
-| track & field vs swimming | sit up ✗ (19.7%) |
-| track & field vs badminton | standing long jump ✓ (16.5%) |
-| football vs baseball | BMI ✓ (15.6%) |
-| football vs swimming | sit up ✓ (17.4%) |
-| football vs badminton | sit up ✓ (20.4%) |
-| baseball vs swimming | sit up ✓ (27.1%) |
-| baseball vs badminton | grip strength (L) ✗ (23.5%) |
-| swimming vs badminton | sit and reach ✗ (23.4%) |
-| **Matches with paper** | **7/10** |
+| Sports types | SHAP Value (80/20) | SHAP Value (20/80) |
+|---|---|---|
+| track & field vs football | standing long jump ✓ (17.3%) | standing long jump ✓ (15.2%) |
+| track & field vs baseball | BMI ✓ (16.6%) | BMI ✓ (19.1%) |
+| track & field vs swimming | sit and reach ✓ (18.2%) | sit up ✗ (19.7%) |
+| track & field vs badminton | standing long jump ✓ (17.7%) | standing long jump ✓ (16.5%) |
+| football vs baseball | BMI ✓ (16.0%) | BMI ✓ (15.6%) |
+| football vs swimming | sit up ✓ (19.3%) | sit up ✓ (17.4%) |
+| football vs badminton | sit up ✓ (25.3%) | sit up ✓ (20.4%) |
+| baseball vs swimming | sit up ✓ (22.7%) | sit up ✓ (27.1%) |
+| baseball vs badminton | sit up ✓ (24.5%) | grip strength (L) ✗ (23.5%) |
+| swimming vs badminton | side step ✗ (19.7%) | sit and reach ✗ (23.4%) |
+| **Matches with paper** | **9/10** | **7/10** |
 
 ## 4. Track & field vs football: stability across 30 seeds
 
