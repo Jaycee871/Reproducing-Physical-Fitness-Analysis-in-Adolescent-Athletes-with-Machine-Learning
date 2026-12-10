@@ -70,14 +70,16 @@ ITEMS = [
 ]
 
 out = ["# Reproducibility Checklist — Counterexample Tables (slide version)", "",
-       "Left column: original setting. Right column: the counterexample setting (one change, everything else the same).",
+       "Both columns are our own reruns, not numbers copied from the paper. Left column: the original setting (as in the paper/public code). Right column: the counterexample setting (one change, everything else the same). Each cell is the most important element (top SHAP value) of that sport pair.",
        "A **bold** cell on the right means the most important element (top SHAP value) of that sport pair changed.", ""]
 for n, name, change, h1, h2, base, alt in ITEMS:
     out += [f"## Item {n}. {name}", "", f"Change: {change}.", ""]
     for p in PROTO:
         (t1, p1), (t2, p2) = base(p), alt(p)
         changed = sum(a != b for a, b in zip(t1, t2))
-        out += [f"### {PROTO[p]}", "", f"| Sports types | {h1} | {h2} |", "|---|---|---|"]
+        c1 = h1.replace("SHAP Value (", "Original setting (")
+        c2 = h2.replace("SHAP Value (", "Counterexample (")
+        out += [f"### {PROTO[p]}", "", f"| Sports types | {c1} | {c2} |", "|---|---|---|"]
         for pair, a, x, b, y in zip(PAIRS, t1, p1, t2, p2):
             right = f"{b} ({y:.1f}%)"
             out.append(f"| {pair} | {a} ({x:.1f}%) | {f'**{right}**' if a != b else right} |")
