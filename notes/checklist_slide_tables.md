@@ -9,7 +9,7 @@ Change: Every sport 50% fewer (716 rows).
 
 ### Paper-description reconstruction (PDR)
 
-| Sports types | Original setting (all data, 1,434 rows) | Counterexample (50% fewer, 716 rows) |
+| Sports types | SHAP Value (original data, 1,434 rows) | SHAP Value (data: every sport 50% fewer, 716 rows) |
 |---|---|---|
 | track & field vs football | standing long jump (17.3%) | standing long jump (19.4%) |
 | track & field vs baseball | BMI (17.7%) | BMI (21.2%) |
@@ -26,7 +26,7 @@ Pairs whose most important element changed: 1 of 10.
 
 ### Public-notebook reconstruction (PNR)
 
-| Sports types | Original setting (all data, 1,434 rows) | Counterexample (50% fewer, 716 rows) |
+| Sports types | SHAP Value (original data, 1,434 rows) | SHAP Value (data: every sport 50% fewer, 716 rows) |
 |---|---|---|
 | track & field vs football | standing long jump (17.3%) | standing long jump (17.3%) |
 | track & field vs baseball | BMI (16.6%) | BMI (17.4%) |
@@ -47,7 +47,7 @@ Change: Train/test 20/80 instead of 80/20.
 
 ### Paper-description reconstruction (PDR)
 
-| Sports types | Original setting (80/20) | Counterexample (20/80) |
+| Sports types | SHAP Value (80/20) | SHAP Value (20/80) |
 |---|---|---|
 | track & field vs football | standing long jump (17.3%) | **weight(kg) (18.2%)** |
 | track & field vs baseball | BMI (17.7%) | BMI (22.2%) |
@@ -64,7 +64,7 @@ Pairs whose most important element changed: 3 of 10.
 
 ### Public-notebook reconstruction (PNR)
 
-| Sports types | Original setting (80/20) | Counterexample (20/80) |
+| Sports types | SHAP Value (80/20) | SHAP Value (20/80) |
 |---|---|---|
 | track & field vs football | standing long jump (17.3%) | standing long jump (15.2%) |
 | track & field vs baseball | BMI (16.6%) | BMI (19.1%) |
@@ -85,7 +85,7 @@ Change: No scaling (SVM, because XGBoost is almost unaffected by scaling).
 
 ### Paper-description reconstruction (PDR)
 
-| Sports types | Original setting (with scaling) | Counterexample (no scaling) |
+| Sports types | SHAP Value (with scaling) | SHAP Value (no scaling) |
 |---|---|---|
 | track & field vs football | sargent jump (22.4%) | **standing long jump (35.8%)** |
 | track & field vs baseball | BMI (14.3%) | **standing long jump (24.4%)** |
@@ -102,7 +102,7 @@ Pairs whose most important element changed: 5 of 10.
 
 ### Public-notebook reconstruction (PNR)
 
-| Sports types | Original setting (with scaling) | Counterexample (no scaling) |
+| Sports types | SHAP Value (with scaling) | SHAP Value (no scaling) |
 |---|---|---|
 | track & field vs football | standing long jump (18.3%) | standing long jump (39.8%) |
 | track & field vs baseball | sargent jump (15.7%) | **standing long jump (24.1%)** |
@@ -123,7 +123,7 @@ Change: SMOTE before splitting.
 
 ### Paper-description reconstruction (PDR)
 
-| Sports types | Original setting (SMOTE on training data) | Counterexample (SMOTE before split) |
+| Sports types | SHAP Value (SMOTE on training data only) | SHAP Value (SMOTE before splitting) |
 |---|---|---|
 | track & field vs football | standing long jump (17.3%) | standing long jump (18.2%) |
 | track & field vs baseball | BMI (17.7%) | BMI (15.4%) |
@@ -140,7 +140,7 @@ Pairs whose most important element changed: 1 of 10.
 
 ### Public-notebook reconstruction (PNR)
 
-| Sports types | Original setting (SMOTE on training data) | Counterexample (SMOTE before split) |
+| Sports types | SHAP Value (SMOTE on training data only) | SHAP Value (SMOTE before splitting) |
 |---|---|---|
 | track & field vs football | standing long jump (17.3%) | standing long jump (16.4%) |
 | track & field vs baseball | BMI (16.6%) | BMI (16.3%) |
@@ -161,7 +161,7 @@ Change: XGBoost default hyperparameters.
 
 ### Paper-description reconstruction (PDR)
 
-| Sports types | Original setting (147 trees, depth 8) | Counterexample (default parameters) |
+| Sports types | SHAP Value (147 trees, depth 8) | SHAP Value (default parameters) |
 |---|---|---|
 | track & field vs football | standing long jump (17.3%) | standing long jump (16.8%) |
 | track & field vs baseball | BMI (17.7%) | BMI (18.3%) |
@@ -178,7 +178,7 @@ Pairs whose most important element changed: 0 of 10.
 
 ### Public-notebook reconstruction (PNR)
 
-| Sports types | Original setting (147 trees, depth 8) | Counterexample (default parameters) |
+| Sports types | SHAP Value (147 trees, depth 8) | SHAP Value (default parameters) |
 |---|---|---|
 | track & field vs football | standing long jump (17.3%) | standing long jump (17.0%) |
 | track & field vs baseball | BMI (16.6%) | BMI (16.3%) |
@@ -199,7 +199,7 @@ Change: Random seed 1 instead of 42.
 
 ### Paper-description reconstruction (PDR)
 
-| Sports types | Original setting (seed 42) | Counterexample (seed 1) |
+| Sports types | SHAP Value (seed 42) | SHAP Value (seed 1) |
 |---|---|---|
 | track & field vs football | standing long jump (17.3%) | standing long jump (16.5%) |
 | track & field vs baseball | BMI (17.7%) | BMI (19.9%) |
@@ -216,7 +216,7 @@ Pairs whose most important element changed: 1 of 10.
 
 ### Public-notebook reconstruction (PNR)
 
-| Sports types | Original setting (seed 42) | Counterexample (seed 1) |
+| Sports types | SHAP Value (seed 42) | SHAP Value (seed 1) |
 |---|---|---|
 | track & field vs football | standing long jump (17.3%) | standing long jump (17.6%) |
 | track & field vs baseball | BMI (16.6%) | BMI (18.7%) |
@@ -273,7 +273,7 @@ Change: Older packages (Python 3.8, scikit-learn 1.2.2, XGBoost 1.7.6).
 
 ### Paper-description reconstruction (PDR)
 
-| Sports types | Original setting (current packages) | Counterexample (older packages) |
+| Sports types | SHAP Value (current packages) | SHAP Value (older packages) |
 |---|---|---|
 | track & field vs football | standing long jump (17.3%) | standing long jump (18.2%) |
 | track & field vs baseball | BMI (17.7%) | BMI (18.6%) |
@@ -290,7 +290,7 @@ Pairs whose most important element changed: 0 of 10.
 
 ### Public-notebook reconstruction (PNR)
 
-| Sports types | Original setting (current packages) | Counterexample (older packages) |
+| Sports types | SHAP Value (current packages) | SHAP Value (older packages) |
 |---|---|---|
 | track & field vs football | standing long jump (17.3%) | standing long jump (18.0%) |
 | track & field vs baseball | BMI (16.6%) | BMI (18.3%) |

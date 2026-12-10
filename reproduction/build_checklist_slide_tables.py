@@ -47,7 +47,7 @@ def from_svm(p, col):
 
 ITEMS = [
     ("1", "Data source & sample size", "Every sport 50% fewer (716 rows)",
-     "SHAP Value (all data, 1,434 rows)", "SHAP Value (50% fewer, 716 rows)",
+     "SHAP Value (original data, 1,434 rows)", "SHAP Value (data: every sport 50% fewer, 716 rows)",
      lambda p: from_lv(0, p), lambda p: from_lv(50, p)),
     ("2", "Data split", "Train/test 20/80 instead of 80/20",
      "SHAP Value (80/20)", "SHAP Value (20/80)",
@@ -56,7 +56,7 @@ ITEMS = [
      "SHAP Value (with scaling)", "SHAP Value (no scaling)",
      lambda p: from_svm(p, "scaled"), lambda p: from_svm(p, "unscaled")),
     ("4", "Class imbalance", "SMOTE before splitting",
-     "SHAP Value (SMOTE on training data)", "SHAP Value (SMOTE before split)",
+     "SHAP Value (SMOTE on training data only)", "SHAP Value (SMOTE before splitting)",
      lambda p: from_cx("0", None, p), lambda p: from_cx("4", "SMOTE before", p)),
     ("5", "Model & hyperparameters", "XGBoost default hyperparameters",
      "SHAP Value (147 trees, depth 8)", "SHAP Value (default parameters)",
@@ -77,8 +77,7 @@ for n, name, change, h1, h2, base, alt in ITEMS:
     for p in PROTO:
         (t1, p1), (t2, p2) = base(p), alt(p)
         changed = sum(a != b for a, b in zip(t1, t2))
-        c1 = h1.replace("SHAP Value (", "Original setting (")
-        c2 = h2.replace("SHAP Value (", "Counterexample (")
+        c1, c2 = h1, h2
         out += [f"### {PROTO[p]}", "", f"| Sports types | {c1} | {c2} |", "|---|---|---|"]
         for pair, a, x, b, y in zip(PAIRS, t1, p1, t2, p2):
             right = f"{b} ({y:.1f}%)"
