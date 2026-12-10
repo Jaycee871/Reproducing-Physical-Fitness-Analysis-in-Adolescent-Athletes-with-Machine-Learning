@@ -77,7 +77,7 @@ for n, name, change, h1, h2, base, alt in ITEMS:
     for p in PROTO:
         (t1, p1), (t2, p2) = base(p), alt(p)
         changed = sum(a != b for a, b in zip(t1, t2))
-        c1, c2 = h1, h2
+        c1, c2 = (h.replace("SHAP Value (", "Top SHAP feature (") for h in (h1, h2))
         out += [f"### {PROTO[p]}", "", f"| Sports types | {c1} | {c2} |", "|---|---|---|"]
         for pair, a, x, b, y in zip(PAIRS, t1, p1, t2, p2):
             right = f"{b} ({y:.1f}%)"
